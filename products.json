@@ -1,0 +1,100 @@
+{
+  "products": [
+    {
+      "id": "P001",
+      "name": "法式碎花连衣裙",
+      "category": "连衣裙",
+      "price": 299.0,
+      "original_price": 399.0,
+      "color": ["红色碎花", "蓝色碎花", "黄色碎花"],
+      "size": ["S", "M", "L", "XL"],
+      "material": "棉质",
+      "style": "法式复古",
+      "scenes": ["约会", "下午茶", "度假", "日常"],
+      "description": "法式复古碎花连衣裙，收腰设计，A字裙摆，优雅气质",
+      "tags": ["夏季新款", "度假风", "收腰", "A字裙"],
+      "stock": 156,
+      "sales": 1245,
+      "rating": 4.8,
+      "image_url": "https://example.com/dress.jpg",
+      "created_at": "2024-03-15"
+    },
+    {
+      "id": "P002",
+      "name": "豆沙色口红",
+      "category": "美妆/口红",
+      "price": 89.0,
+      "original_price": 129.0,
+      "color": ["温柔豆沙"],
+      "shades": ["#E8B298"],
+      "finish": "丝绒哑光",
+      "skin_tone": ["白皮", "黄皮"],
+      "occasion": ["日常", "通勤", "约会"],
+      "duration": "8小时持妆",
+      "description": "哑光丝绒质地豆沙色口红，温柔显白，不拔干",
+      "tags": ["爆款", "显白色", "哑光", "持久"],
+      "stock": 89,
+      "sales": 3256,
+      "rating": 4.9,
+      "image_url": "https://example.com/lipstick.jpg",
+      "created_at": "2024-04-10"
+    },
+    {
+      "id": "P003",
+      "name": "无线蓝牙耳机",
+      "category": "数码/耳机",
+      "price": 399.0,
+      "original_price": 599.0,
+      "color": ["白色", "黑色"],
+      "battery_life": "30小时",
+      "features": ["降噪", "防水", "无线充电"],
+      "compatibility": ["安卓", "iOS"],
+      "description": "真无线蓝牙耳机，主动降噪，30小时续航",
+      "tags": ["降噪", "长续航", "运动", "新款"],
+      "stock": 234,
+      "sales": 891,
+      "rating": 4.7,
+      "image_url": "https://example.com/earphone.jpg",
+      "created_at": "2024-05-20"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "PROMO001",
+      "name": "618大促",
+      "type": "discount",
+      "value": 0.2,
+      "description": "全场8折，部分商品额外优惠",
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-20"
+    },
+    {
+      "id": "PROMO002",
+      "name": "新人专享",
+      "type": "coupon",
+      "value": 50,
+      "description": "新用户满199减50",
+      "start_date": "2024-01-01",
+      "end_date": "2024-12-31"
+    }
+  ],
+  "user_history": [
+    {
+      "user_id": "U001",
+      "user_name": "时尚达人小美",
+      "purchase_history": [
+        {"product_id": "P001", "quantity": 1, "date": "2024-05-15", "color": "红色碎花", "size": "M"},
+        {"product_id": "P002", "quantity": 2, "date": "2024-05-20", "color": "温柔豆沙"}
+      ],
+      "browsing_history": [
+        {"product_id": "P003", "date": "2024-05-25", "duration": 120}
+      ],
+      "preferences": {
+        "style": ["法式", "复古", "优雅"],
+        "color": ["红色", "暖色调"],
+        "price_range": [100, 500],
+        "size": "M"
+      }
+    }
+  ]
+}
